@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Picker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎨 Color Picker</h1>
+    <input type="color" id="colorInput" />
+    
+    <div class="color-box" id="colorBox"></div>
+
+    <p>Hex Code: <span id="hexValue">#ffffff</span></p>
+    <p>RGB Code: <span id="rgbValue">rgb(255, 255, 255)</span></p>
+
+    <button onclick="copyHex()">Copy Hex</button>
+    <button onclick="copyRGB()">Copy RGB</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
